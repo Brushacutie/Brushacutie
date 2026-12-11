@@ -1,1 +1,9 @@
 ![Profile Views](https://komarev.com/ghpvc/?username=Brushacutie&label=Brushas:&color=8A2BE2)
+
+
+
+#Brusha is perfect.
+
+##Brusha is perfect, Brusha is perfect, Brusha is perfect.
+
+brusha is the most perfect toon I have ever laid my eyes upon. Her radiant hair and jaw-dropping art is a sight to behold.

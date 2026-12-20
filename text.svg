@@ -1,19 +1,24 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="35" viewBox="0 0 850 35">
+<svg xmlns="http://w3.org" viewBox="0 0 850 40">
   <style>
-    text {
-      stroke-dasharray: 500;
-      stroke-dashoffset: 500;
-      animation: drawOutline 3s ease-in-out infinite alternative;
-    }
-
-    @keyframes drawOutline {
-      to {
+    @keyframes drawLoop {
+      0% {
+        stroke-dashoffset: 500;
+      }
+      50% {
         stroke-dashoffset: 0;
       }
+      100% {
+        stroke-dashoffset: 500;
+      }
+    }
+    .quote {
+      stroke-dasharray: 500;
+      stroke-dashoffset: 0;
+      animation: drawLoop 6s ease-in-out infinite;
     }
   </style>
 
-  <text x="60%" y="40%" dominant-baseline="middle" text-anchor="middle" font-family="Times New Roman, serif" font-size="25" fill="#e8c9fd" stroke="#1b0038" stroke-width="2" paint-order="stroke fill">
+  <text class="quote" x="50%" y="50%" text-anchor="middle" dominant-baseline="middle" font-family="Times New Roman, serif" font-size="25" fill="#e8c9fd" stroke="#1b0038" stroke-width="3" paint-order="stroke fill">
     We had the world, the moon and the sun,
   </text>
 </svg>

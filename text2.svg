@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100" viewBox="0 0 850 100">
+  <style>
+    text {
+      stroke-dasharray: 500;
+      stroke-dashoffset: 500;
+      animation: drawOutline 3s ease-in-out forwards;
+    }
+
+    @keyframes drawOutline {
+      to {
+        stroke-dashoffset: 0;
+      }
+    }
+  </style>
+
+  <text x="60%" y="40%" dominant-baseline="middle" text-anchor="middle" font-family="Times New Roman, serif" font-size="25" fill="#e8c9fd" stroke="#1b0038" stroke-width="2" paint-order="stroke fill">
+    I fell in your arms, when i should have run
+  </text>
+</svg>

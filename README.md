@@ -5,3 +5,4 @@
 ![Profile Views](https://komarev.com/ghpvc/?username=Brushacutie&label=Brushas:&color=8A2BE2)
 
 <img src="./text.svg" width="100%">
+<img src="./text2.svg" width=100%>

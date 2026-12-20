@@ -3,7 +3,7 @@
     text {
       stroke-dasharray: 500;
       stroke-dashoffset: 500;
-      animation: drawOutline 3s ease-in-out forwards;
+      animation: drawOutline 3s ease-in-out infinite alternative;
     }
 
     @keyframes drawOutline {

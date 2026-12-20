@@ -13,7 +13,7 @@
     }
   </style>
 
-  <text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" font-family="Times New Roman, serif" font-size="25" fill="#e8c9fd" stroke="#1b0038" stroke-width="2" paint-order="stroke fill">
+  <text x="60%" y="50%" dominant-baseline="middle" text-anchor="middle" font-family="Times New Roman, serif" font-size="25" fill="#e8c9fd" stroke="#1b0038" stroke-width="2" paint-order="stroke fill">
     We had the world, the moon and the sun,
   </text>
 </svg>

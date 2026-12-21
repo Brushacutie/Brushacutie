@@ -10,11 +10,13 @@
   <img src="https://readme-typing-svg.demolab.com?font=Times+new+roman&pause=1000&color=A936E3DE&repeat=false&width=150&height=35&vCenter=true&lines=About+me!" alt="About me!">
 </summary>
   <br>
+  
   ```
   She/her
   Lesbian
   Dni homophobes, nazis, racists, darkshippers, under 15
   Not sure if you noticed, but I really love Brusha!
-  Other fandoms I'm in are, but are not limited to: Cookie Run Kingdom(venom dough cookie my love), Fnaf, Flavor Frenzy, Hollow Knight/Silksong, Sonic the Hedgehog, and Undertale/Deltarune
+  Other fandoms I'm in are, but are not limited to: Cookie Run Kingdom(venom dough cookie my love), Fnaf, Flavor Frenzy, Hollow Knight/Silksong, Sonic the Hedgehog, and Undertale/Deltarune 
   ```
+  
     </details>

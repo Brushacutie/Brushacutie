@@ -10,5 +10,11 @@
   <img src="https://readme-typing-svg.demolab.com?font=Times+new+roman&pause=1000&color=A936E3DE&repeat=false&width=150&height=35&vCenter=true&lines=About+me!" alt="About me!">
 </summary>
   <br>
-  <img src="https://readme-typing-svg.demolab.com?font=Times+new+roman&duration=1&pause=1000&color=B687FFDE&multiline=true&repeat=false&width=150&lines=she%2Fher;Lesbian;Dni+homophobes%2FNazis%2FDarkshippers%2FUnder+15;I+block+free+as+a+bird;Not+sure+if+you+noticed%2C+but+I+really+love+Brusha!;Other+fandoms+i'm+in+include+but+are+not+limited+to%3A+Cookie+Run+Kingdom%2C+Hollow+Knight%2FSilksong%2C+Flavor+Frenzy%2C+Sonic+the+Hedgehog%2C+and+TADC+" alt="Details">
+  ```
+  She/her
+  Lesbian
+  Dni homophobes, nazis, racists, darkshippers, under 15
+  Not sure if you noticed, but I really love Brusha!
+  Other fandoms I'm in are, but are not limited to: Cookie Run Kingdom(venom dough cookie my love), Fnaf, Flavor Frenzy, Hollow Knight/Silksong, Sonic the Hedgehog, and Undertale/Deltarune
+  ```
     </details>

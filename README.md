@@ -19,4 +19,4 @@
   Other fandoms I'm in are, but are not limited to: Cookie Run Kingdom(venom dough cookie my love), Fnaf, Flavor Frenzy, Hollow Knight/Silksong, Sonic the Hedgehog, and Undertale/Deltarune 
   ```
   
-    </details>
+

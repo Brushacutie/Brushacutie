@@ -11,12 +11,12 @@
 </summary>
   <br>
   
-  ```
+  h
   She/her
   Lesbian
   Dni homophobes, nazis, racists, darkshippers, under 15
   Not sure if you noticed, but I really love Brusha!
   Other fandoms I'm in are, but are not limited to: Cookie Run Kingdom(venom dough cookie my love), Fnaf, Flavor Frenzy, Hollow Knight/Silksong, Sonic the Hedgehog, and Undertale/Deltarune 
-  ```
+ h
   
 

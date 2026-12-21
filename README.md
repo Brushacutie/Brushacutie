@@ -23,5 +23,7 @@
   Favorite show is murder drones
  ```
  </details>
+
+[![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31aiaj6qj7xkzln6xmuh3qgo232q&cover_image=true&theme=default&show_offline=true&background_color=121212&interchange=false&profanity=false&hide_remaster=false)](https://spotify-github-profile.kittinanx.com/api/view?uid=31aiaj6qj7xkzln6xmuh3qgo232q&redirect=true)
   
 <img src="https://cdn.photo2url.com/uploads/2026/12/2d319a78-3fe0-43b6-a054-c759060fa033.jpg" width="100%">
